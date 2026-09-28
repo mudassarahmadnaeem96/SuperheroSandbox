@@ -1,0 +1,16 @@
+{
+    "name": "Superhero.Player",
+    "rootNamespace": "",
+    "references": [
+        "GUID:744816f5ad7e32644a0a48f1e76c314c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
