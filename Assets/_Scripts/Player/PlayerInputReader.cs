@@ -11,7 +11,10 @@ namespace Superhero.Player
 
         public bool JumpPressed { get; private set; }
         public bool SprintHeld { get; private set; }
+        public bool FlightPressed { get; private set; }
 
+        public bool AscendHeld { get; private set; }
+        public bool DescendHeld { get; private set; }
         private void Awake()
         {
             inputActions = new PlayerInputActions();
@@ -34,6 +37,10 @@ namespace Superhero.Player
 
             JumpPressed = inputActions.Player.Jump.WasPressedThisFrame();
             SprintHeld = inputActions.Player.Sprint.IsPressed();
+            FlightPressed = inputActions.Player.Flight.WasPressedThisFrame();
+
+            AscendHeld = inputActions.Player.Ascend.IsPressed();
+            DescendHeld = inputActions.Player.Descend.IsPressed();
         }
     }
 }
